@@ -30,7 +30,7 @@ class PluginStatsSatisfaction
 
     /**
      * Échelle de calcul de la moyenne de plusieurs notes : celle des questions si elles ont toutes la même (par
-     * exemple 5), sinon la plus grande. Même règle que Satisfaction client (PluginSatisfactionclientQuestion::commonScale).
+     * exemple 5), sinon la plus grande. Même règle que dans Satisfaction client.
      */
     public static function commonScale(array $ratingQuestions): int
     {
